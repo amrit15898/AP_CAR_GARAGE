@@ -1,0 +1,23 @@
+# === Python Build and Cache Files ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# === Local Virtual Environments ===
+env/
+venv/
+ENV/
+.env/
+
+# === Environment Configuration (CRITICAL: Never leak your API Keys!) ===
+.env
+
+# === Database & Migration Cache ===
+# Keeps local Alembic cache clean, but allows tracking of your actual migration files
+alembic/__pycache__/
+alembic/versions/__pycache__/
+
+# === OS Specific Hidden Files ===
+.DS_Store
+Thumbs.db
